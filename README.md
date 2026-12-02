@@ -21,4 +21,9 @@ Based on the tilt of each line we can measure the correlation between weight and
 
 
 Here is my second Visualization: <img width="1400" height="865" alt="Spearmans Corelation Visual 1" src="https://github.com/user-attachments/assets/9e3a4a61-f665-472d-9116-fffc1733477c" />
+This second Visualization expands upon the scatterplots, by condensing each race type in one number. Each bar represents the correlation between weight and points in that given race type.
+
+In order to create this chart I used Spearman's correlation. It  measures the consistency at which two variables move together in one direction. It is not concerned with how much they go up or down, but with how well they move together. The correlation assigns a number from -1 to +1, +1 being a perfect upward relationship, and -1 a perfect downward relationship. If 0 is assigned, then there is no consistent correlation.
+
+
 This chart shows the strength of correlation between rider weight (KG) and points earned by race category. Based on this chart, we can see that there is: a strong correlation between lighter weight and Climber, a strong correlation between heavier weight and Sprinter, a moderate correlation between lighter weight and GC, and a week correlation between heavier weight and the remaining catagories (TT, One Day, Hills).
