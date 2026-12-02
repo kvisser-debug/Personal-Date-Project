@@ -6,7 +6,7 @@ This is a repository for my work during this project.
 
  • Data Process: The first step of the data process was to locate the most relevant and complete data to answer my guiding question. After examining a number of options, it was clear that Procyclingstats.com was the best option. The website contains hundreds of pages of data on Pro Cycling. The site gathers its data through a combination of: live race trackers, official race results, team websites, official organization websites, and social media. The data on this site specifically helps answer my leading question, as it is precisely the data my question calls for (weight, # of wins, race type, rider name). 
 
-The race types are grouped into five categories: GC, Climber, Hills, One Day, TT, Sprint. In order to keep things clear and relevant, I elected to collect data for only the top 100 current riders (classified as such by how many points they have earned across each race type). The data was scraped from the site and placed into a spreadsheet.  rider_data
+The race types are grouped into five categories: GC, Climber, Hills, One Day, TT, Sprint. In order to keep things clear and relevant, I elected to collect data for only the top 100 current riders (classified as such by how many points they have earned across each race type). The data was scraped from the site and placed into a spreadsheet.[ rider_data](https://docs.google.com/spreadsheets/d/11KIK0G4qRS766WXanX1g1ar-LWZ6mGiAYURX4YEXO2E/edit?usp=sharing)
 
 Next, it was time to clean and process the data. The cleaning steps are as follows: 
 Remove the column containing row counters (the counters did not match the row number or rider number and created confusion). 
