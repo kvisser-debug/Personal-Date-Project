@@ -15,6 +15,10 @@ Create a new column: BMI. This was in order to be able to perform analysis to ge
 Here is the final Data Set: https://1drv.ms/x/c/bd396c93284a4a2a/IQBBAnHCL21fT53wVrhOACy1AWjVxlN8yqGI91HLVQniOlI
 
 Here is my first Visualization <img width="1178" height="728" alt="image" src="https://github.com/user-attachments/assets/40fb01dc-7d2c-40e8-b639-68fb0cff67e3" />
+This first visualization is a logarithmic based scatter plot. This plot shows 6 panels, one for each race type. Each panel has 99 dots, one per rider. The x-axis represents the rider's weight in kilograms. The y-axis is how many points that rider has in the given race type." The line shows the overall trend for each race type, and the shaded band shows how uncertain/certain that trend is.
+
+Based on the tilt of each line we can measure the correlation between weight and points earned. Rather than using the raw data, the log was chosen to account for the skewing that a few strong outliers would have caused. 
+
 
 Here is my second Visualization: <img width="1400" height="865" alt="Spearmans Corelation Visual 1" src="https://github.com/user-attachments/assets/9e3a4a61-f665-472d-9116-fffc1733477c" />
 This chart shows the strength of correlation between rider weight (KG) and points earned by race category. Based on this chart, we can see that there is: a strong correlation between lighter weight and Climber, a strong correlation between heavier weight and Sprinter, a moderate correlation between lighter weight and GC, and a week correlation between heavier weight and the remaining catagories (TT, One Day, Hills).
