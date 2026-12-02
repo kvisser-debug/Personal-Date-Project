@@ -28,6 +28,15 @@ In order to create this chart I used Spearman's correlation. It  measures the co
 • Analysis: Finally, the ReadMe should describe the results of at least one method from this course that you applied to the dataset and what you learned from it. This can be anything from a simple EDA technique like identifying outliers, making a box plot of a column, evaluating the summary statistics (Tukey’s 5 numbers), to one of the regression models from supervised learning, or one of the clustering methods from unsupervised learning. This is not an exhaustive list of possibilities and as with the previous components doesn’t need to be long or drawn out.
 
 I performed analysis using summary statistics (Tukey’s 5 numbers). This is what I found: 
+| Variable | Min | Q1 | Median | Q3 | Max |
+|---|---:|---:|---:|---:|---:|
+| Age | 20 | 24 | 26 | 29.5 | 37 |
+| BMI | 17.7 | 19.6 | 20.5 | 21.5 | 24.2 |
+| Climber | 4 | 363.5 | 1010 | 2390 | 11050 |
+| Height (m) | 1.65 | 1.75 | 1.80 | 1.85 | 1.95 |
+| Points | 536 | 632 | 778 | 1075.5 | 3715 |
+| Sprint | 0 | 10 | 88 | 491.5 | 8071 |
+| Weight (kg) | 52 | 61.5 | 65 | 72 | 92 |
 
 This tells us that: 
 Height is the most symmetric variable. The median (1.80) sits exactly in the middle of Q1 (1.75) and Q3 (1.85).
